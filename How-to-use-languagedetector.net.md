@@ -5,4 +5,4 @@
 2. Ensure the dll's are set to CopyToOutputDirectory as below
 
 ## To understand how the languagedetector.net API work visit these links:
-[https://github.com/tesseract-ocr/tesseract/wiki/APIExample](https://github.com/tesseract-ocr/tesseract/wiki/APIExample)
+[https://github.com/tvn-cosine/languagedetector.net/wiki/Detecting-a-language-from-text](https://github.com/tvn-cosine/languagedetector.net/wiki/Detecting-a-language-from-text)
